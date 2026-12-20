@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elmerinpiha-apu.fi/sitemap.xml
